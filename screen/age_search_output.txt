@@ -1,0 +1,2 @@
+Highest correlation over 2 groups x 10001 seeds x 2 distributions x 2 subsets: 0.999399
+An exact match needs correlation 1 (to about 1e-12).
